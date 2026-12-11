@@ -18,8 +18,7 @@ dist/
 build/
 
 # ===== WorkBuddy、Hyperframes 临时目录（重点，递归所有层级）=====
-**/.workbuddy/
-**/.hyperframes/
+**/.workbuddy/tmp/
 
 # ===== 通用临时、日志、压缩包 =====
 *.log
