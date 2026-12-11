@@ -1,0 +1,57 @@
+{
+  "hook": {
+    "start": 0.0,
+    "duration": 9.66,
+    "narr": 8.705,
+    "narr_start": 0.3
+  },
+  "tension": {
+    "start": 9.66,
+    "duration": 7.9,
+    "narr": 6.949,
+    "narr_start": 9.96
+  },
+  "reveal": {
+    "start": 17.56,
+    "duration": 10.12,
+    "narr": 9.169,
+    "narr_start": 17.86
+  },
+  "token": {
+    "start": 27.68,
+    "duration": 10.02,
+    "narr": 9.068,
+    "narr_start": 27.98
+  },
+  "embed": {
+    "start": 37.7,
+    "duration": 10.31,
+    "narr": 9.363,
+    "narr_start": 38.0
+  },
+  "attention": {
+    "start": 48.01,
+    "duration": 13.45,
+    "narr": 12.499,
+    "narr_start": 48.31
+  },
+  "dist": {
+    "start": 61.46,
+    "duration": 10.58,
+    "narr": 9.628,
+    "narr_start": 61.76
+  },
+  "loop": {
+    "start": 72.04,
+    "duration": 9.03,
+    "narr": 8.079,
+    "narr_start": 72.34
+  },
+  "claim": {
+    "start": 81.07,
+    "duration": 7.74,
+    "narr": 6.785,
+    "narr_start": 81.37
+  },
+  "_total": 88.81
+}
